@@ -1,18 +1,19 @@
-"""One-line excuse for the missed 9 AM call, iteration 2.
+"""Missed 9 AM call excuse, iteration 3.
 
-Stronger than the live sofa line: a neighbour's toddler, pyjamas,
-a balcony, firefighters, and a piece of toast that explains
-itself. The two clock times bracket the 9:00 call, so the excuse
-is believable in structure even though it is absurd in content.
+Twice the mechanism of v2: instead of one balcony mishap, an
+escalating lift inventory (man, sofa, goldfish, cake, cat, twin
+lamps, fern, mum on speaker) where every item raises the
+absurdity, then a lease-signing punch that makes the favour
+permanent. The 8:59 timestamp brackets the missed 9:00 call.
 """
 
 import os
 
-# Revision: dropping "still" keeps the toast punch inside the
-# 120-character gate and makes the rescue time land cleaner.
+# Revision: "his mum" cut to "mum" -- whose mum reads instantly
+# from "his lease", saving characters for the full inventory.
 EXCUSE = (
-    "At 8:59 my neighbour's toddler locked me on the balcony in "
-    "pyjamas; firefighters freed me at 9:07, holding his toast."
+    "8:59, held the lift: man, sofa, goldfish, cake, cat, twin "
+    "lamps, fern, mum on speaker. Floor 3, I signed his lease."
 )
 
 
