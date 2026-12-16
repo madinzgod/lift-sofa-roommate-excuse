@@ -1,19 +1,19 @@
-"""Missed 9 AM call excuse, iteration 3.
+"""Missed 9 AM call excuse, iteration 4.
 
-Twice the mechanism of v2: instead of one balcony mishap, an
-escalating lift inventory (man, sofa, goldfish, cake, cat, twin
-lamps, fern, mum on speaker) where every item raises the
-absurdity, then a lease-signing punch that makes the favour
-permanent. The 8:59 timestamp brackets the missed 9:00 call.
+Raises v3's stakes: the plain cake becomes a wedding cake, so
+holding the lift at 8:59 is no longer politeness -- one dropped
+item ruins a wedding, which makes signing his lease on floor 3
+feel like the smaller disaster. Escalating inventory intact,
+118 of the 120-character gate.
 """
 
 import os
 
-# Revision: "his mum" cut to "mum" -- whose mum reads instantly
-# from "his lease", saving characters for the full inventory.
+# Revision: the wedding cake implies whose morning this was, so
+# no characters are spent naming the man separately.
 EXCUSE = (
-    "8:59, held the lift: man, sofa, goldfish, cake, cat, twin "
-    "lamps, fern, mum on speaker. Floor 3, I signed his lease."
+    "8:59, held the lift: sofa, goldfish, wedding cake, cat, "
+    "twin lamps, fern, mum on speaker. Floor 3, I signed his lease."
 )
 
 
