@@ -1,28 +1,27 @@
-"""Write the one-line excuse for the missed 9 AM call.
+"""One-line excuse for the missed 9 AM call, iteration 2.
 
-The joke needs a morning a real person could have lived, so it
-stays small and physical: one held lift door, one stranger moving
-furniture alone, and a favour that quietly turns into a tenancy.
-No alarm clock, no traffic, no oversleeping.
+Stronger than the live sofa line: a neighbour's toddler, pyjamas,
+a balcony, firefighters, and a piece of toast that explains
+itself. The two clock times bracket the 9:00 call, so the excuse
+is believable in structure even though it is absurd in content.
 """
 
 import os
 
-# Tightened from the first draft, which ran past the 120-character
-# gate: "all by himself" and "basically" were padding, and the
-# punch lands harder when the roommate claim arrives unqualified.
+# Revision: dropping "still" keeps the toast punch inside the
+# 120-character gate and makes the rescue time land cleaner.
 EXCUSE = (
-    "Sorry, I held the lift at 8:59 for a man moving a sofa alone; "
-    "by floor three I was his roommate and you'd hung up."
+    "At 8:59 my neighbour's toddler locked me on the balcony in "
+    "pyjamas; firefighters freed me at 9:07, holding his toast."
 )
 
 
 def main() -> None:
-    # The gate: UTF-8 text, 1 to 120 characters, a single line.
     assert 1 <= len(EXCUSE) <= 120, len(EXCUSE)
     assert "\n" not in EXCUSE and EXCUSE.strip()
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+    out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as fh:
         fh.write(EXCUSE)
 
 
