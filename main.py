@@ -1,19 +1,20 @@
-"""Missed 9 AM call excuse, iteration 4.
+"""Missed 9 AM call excuse, iteration 5.
 
-Raises v3's stakes: the plain cake becomes a wedding cake, so
-holding the lift at 8:59 is no longer politeness -- one dropped
-item ruins a wedding, which makes signing his lease on floor 3
-feel like the smaller disaster. Escalating inventory intact,
-118 of the 120-character gate.
+Stronger than v4 two ways: the clock brackets the missed call
+(8:58 held, 9:04 signed, so 9:00 died mid-lift), and the
+inventory gains the best man, turning the wedding cake from
+cargo into a wedding party the narrator personally detained.
+The lease punch stays as the smaller disaster.
 """
 
 import os
 
-# Revision: the wedding cake implies whose morning this was, so
-# no characters are spent naming the man separately.
+# Revision: inventory climaxes on people, not objects -- fern,
+# then best man, then mum on speaker last, the one witness.
 EXCUSE = (
-    "8:59, held the lift: sofa, goldfish, wedding cake, cat, "
-    "twin lamps, fern, mum on speaker. Floor 3, I signed his lease."
+    "8:58, held lift: sofa, goldfish, wedding cake, cat, "
+    "twin lamps, fern, best man, mum on speaker. "
+    "9:04, signed his lease."
 )
 
 
