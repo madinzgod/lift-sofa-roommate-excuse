@@ -1,20 +1,18 @@
-"""Missed 9 AM call excuse, iteration 5.
+"""Missed 9 AM call excuse, iteration 6.
 
-Stronger than v4 two ways: the clock brackets the missed call
-(8:58 held, 9:04 signed, so 9:00 died mid-lift), and the
-inventory gains the best man, turning the wedding cake from
-cargo into a wedding party the narrator personally detained.
-The lease punch stays as the smaller disaster.
+Double v5's cast and stakes: the groom himself and the rings
+join the detained wedding party, so the narrator is not just
+holding furniture -- he is personally delaying a wedding, with
+mum on speaker as witness, and still signs the lease at 9:04.
 """
 
 import os
 
-# Revision: inventory climaxes on people, not objects -- fern,
-# then best man, then mum on speaker last, the one witness.
+# Revision: rings placed just before mum so the two things that
+# can ruin the wedding -- lost rings, witnessing mother -- climax.
 EXCUSE = (
-    "8:58, held lift: sofa, goldfish, wedding cake, cat, "
-    "twin lamps, fern, best man, mum on speaker. "
-    "9:04, signed his lease."
+    "8:58, held lift: groom, sofa, goldfish, wedding cake, cat, "
+    "best man, rings, mum on speaker. 9:04, signed his lease."
 )
 
 
